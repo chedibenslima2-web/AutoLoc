@@ -2,8 +2,6 @@ package tn.esprit.autoloc.domain;
 
 import jakarta.persistence.*;
 import lombok.*;
-import java.time.LocalDate;
-import java.math.BigDecimal;
 import java.util.HashSet;
 import java.util.Set;
 
