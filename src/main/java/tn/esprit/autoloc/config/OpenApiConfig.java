@@ -1,0 +1,1 @@
+package tn.esprit.autoloc.config; @org.springframework.context.annotation.Configuration @io.swagger.v3.oas.annotations.OpenAPIDefinition(info = @io.swagger.v3.oas.annotations.info.Info(title = "AutoLoc API", version = "1.0", description = "API de location")) public class OpenApiConfig {}

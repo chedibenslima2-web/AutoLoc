@@ -61,7 +61,9 @@ public class VehiculeServiceImpl implements IVehiculeService {
         vehiculeRepository.deleteById(id);
     }
 
+
     private void valider(Vehicule vehicule) {
+        if (vehicule.getCategorie() == null || vehicule.getStatut() == null || vehicule.getTarifJournalier() == null || vehicule.getImmatriculation() == null || vehicule.getImmatriculation().isBlank() || vehicule.getMarque() == null || vehicule.getMarque().isBlank() || vehicule.getModele() == null || vehicule.getModele().isBlank()) throw new IllegalArgumentException("Champs obligatoires manquants");
         if (vehicule.getTarifJournalier() != null && vehicule.getTarifJournalier().signum() < 0) {
             throw new IllegalArgumentException("Le tarif journalier ne peut pas être négatif");
 
